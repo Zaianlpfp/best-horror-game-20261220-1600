@@ -1,0 +1,17 @@
+/* Vesper House page shell: one amber lantern glow on blue-black, nothing else. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #04070e; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  background:
+    radial-gradient(720px 420px at 50% 46%, rgba(255, 176, 72, .13), transparent 65%),
+    radial-gradient(1200px 800px at 50% 120%, #0a1626 0%, #04070e 62%);
+  font-family: Georgia, "Times New Roman", serif; color: #d8c9a3;
+}
+#stage { position: relative; line-height: 0; }
+canvas#game {
+  width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block;
+  background: #060b16; cursor: crosshair;
+  box-shadow: 0 0 0 1px #24344d, 0 24px 90px rgba(0, 0, 0, .85), 0 0 120px rgba(255, 170, 60, .08);
+}
+#fallback { display: none; line-height: 1.5; max-width: 640px; text-align: center; }
