@@ -1,4 +1,4 @@
-// THE LAST LANTERN — Vesper House: entry packager (Node, standard library only).
+// MOTHER'S COAT: entry packager (Node, standard library only).
 // The game itself is the static site under game/ (index.html plus plain scripts,
 // no library, no network). This program copies game/ and screenshots/ beside it
 // into the output directory and writes dossier.json, the summary the judge reads,
